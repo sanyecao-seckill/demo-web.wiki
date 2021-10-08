@@ -1,0 +1,25 @@
+这里展示一些示例中提到的mock接口：
+
+### 查看商品
+#### http://localhost:8080/mock/productDesc?productId=20002001
+#### 说明：在数据库初始化一条数据后，可以通过该接口查看当前商品的基本信息
+
+### 进商详页
+#### http://localhost:8080/mock/index?productId=20002001
+#### 说明：模拟进商详页，可以看到商品分别在普通商品和秒杀商品时，不同的展示
+
+### 创建活动
+#### http://localhost:8080/mock/createActivity?productId=20002001&stockNum=4
+#### 说明：简单模拟运营后台创建活动，可以设置要参加秒杀活动的商品以及活动库存，其他全走默认设置了，如果想设置其他属性，可以修改对应接口的设置默认值逻辑
+
+### 查看活动
+#### http://localhost:8080/mock/activityDesc?productId=20002001
+#### 说明：模拟查看活动信息
+ 
+### 活动开始
+#### http://localhost:8080/mock/startActivity?productId=20002001
+#### 说明：模拟work按时启动活动，这里手动触发
+
+### 活动结束
+#### http://localhost:8080/mock/endActivity?productId=20002001
+#### 说明：模拟work或人工关闭活动，这里手动触发
