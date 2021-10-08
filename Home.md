@@ -1,6 +1,8 @@
 ## 项目编译问题
-### jdk版本：1.8
-### maven：依赖demo-support中的demo-support-export包，所以需要先编译demo-support-export；其他依赖都是公共资源包
+### jdk版本：
+    1.8
+### maven依赖
+依赖demo-support中的demo-support-export包，所以需要先编译demo-support-export；其他依赖都是公共资源包
 
 
 ## mock接口说明
