@@ -6,7 +6,7 @@
 
 ### 进商详页
 #### http://localhost:8080/mock/index?productId=20002001
-#### 说明：模拟进商详页，可以看到商品分别在普通商品和秒杀商品时，不同的展示
+#### 说明：模拟抢购入口-商详页，可以看到商品分别在普通商品和秒杀商品时，不同的按钮展示
 
 ### 创建活动
 #### http://localhost:8080/mock/createActivity?productId=20002001&stockNum=4
