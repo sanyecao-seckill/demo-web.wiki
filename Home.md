@@ -1,7 +1,12 @@
+#项目简介
+该项目主要提供HTTP接口，做业务聚合
+
+以下内容也许对你有帮助！
+
 ## 项目编译问题
-### jdk版本：
+### 1.jdk版本：
     1.8
-### maven依赖
+### 2.maven依赖
 依赖demo-support中的demo-support-export包，所以需要先编译demo-support-export；其他依赖都是公共资源包
 
 
