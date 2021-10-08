@@ -1,3 +1,9 @@
+## 项目编译问题
+### jdk版本：1.8
+### maven：依赖demo-support中的demo-support-export包，所以需要先编译demo-support-export；其他依赖都是公共资源包
+
+
+## mock接口说明
 这里展示一些示例中提到的mock接口，要开展一场活动，需要创建活动、开始活动、关闭活动，过程中可以查看相关信息
 
 ### 查看商品
